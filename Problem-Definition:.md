@@ -12,7 +12,7 @@
 |6|Should it have a container?|yes|objective|
 |7|How much should the container hold?|minimum 1kg|constraint|
 |8|Do you want it to be single-tasking or multi-tasking?|single-tasking|constraint|
-|9|How long should the bot be used for in a day?|3hr|
+|9|How long should the bot be used for in a day?|3hr|  constraint
 |10|Should the bot have a camera ?|yes|function|
 |11|Should it be automatic or semi-automatic?|semi-automatic|constraint|
 |12|Do you want any alert notification?|yes|function|
