@@ -14,7 +14,7 @@
 |8|Do you want it to be single-tasking or multi-tasking?|single-tasking|constraint|
 |9|How long should the bot be used for in a day?|3hr|  constraint
 |10|Should the bot have a camera ?|yes|function|
-|11|Should it be automatic or semi-automatic?|semi-automatic|constraint|
+|11|Should it be automatic or semi-automatic?|semi-automatic|objective|
 |12|Do you want any alert notification?|yes|function|
 |13|Do you want security alert feature ?|yes|function|
 |14|Do you prefer any shape or design of the machine?|no|objective|
