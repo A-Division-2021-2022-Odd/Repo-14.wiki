@@ -1,4 +1,4 @@
-### Establishing functions: 
+## Establishing functions: 
 
 |SI.NO|Functions from user perspective|Function designer perspective|
 |-----|-------------------------------|-----------------------------|
@@ -9,7 +9,7 @@
 |5|   |dropping in the container with the help of arm|
 
 
-### morphological chart
+## morphological chart
 |SI.NO|Subfunctions|mean 1|mean 2|mean 3|mean 4|
 |-----|------------|------|------|-----|-------|
 |1|LED|RGB|SMD|COB|
