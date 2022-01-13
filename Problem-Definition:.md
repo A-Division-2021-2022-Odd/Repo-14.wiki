@@ -35,13 +35,13 @@ Step 1: Prepare a list of design constraints
  |table 2 : Constraints identified|
 |SL.NO| CONSTRAINTS|
 |------|-----------|
- |  1  |Size of the bot should be of 2feet |
- | 2   | The budget of the bot is within 9000|
-| 3|  | The machine should be ready within 3 months |
-| 4|   The machine should take 30-45 minutes to complete the task |
-|5|   The container should have the capacity of holding upto 1kg |
-|6 | The machine should be single-tasking |
-|7| The bot shall be used for 3 hours in a day | 
+ |1|Size of the bot should be of 2feet |
+ |2|The budget of the bot is within 9000|
+|3|The machine should be ready within 3 months |
+|4|The machine should take 30-45 minutes to complete the task |
+|5|The container should have the capacity of holding upto 1kg |
+|6 |The machine should be single-tasking |
+|7|The bot shall be used for 3 hours in a day | 
 Problem defnition 1.2 :- 
 Design a machine which should be within the budget of 9000, should be of the size 2 feet , which should be single tasking , it should have the capacity of holding the weight upto 1kg , the machine should complete its task within 30-45 minutes .
 1.3. Identyfying clients functions 
@@ -49,5 +49,9 @@ Step 1 : prepare a list of design functions
 | Table 3 : Functions identified | 
 | SL.NO| FUNCTIONS | 
 |-------|-----------|
-| 1 | The bot should pluck the fruits/ vegetables | 
-|2| The bot should 
+|1| The bot should pluck the fruits/ vegetables | 
+|2| The bot should be containing a camera to identify the fruit |
+|3| The bot should have a alert notification |
+|4| The bot should have a security feature | 
+Problem defnition : 1.3 
+Design a machine which should pluck the fruits/ vegetables ,. It should contain a camera to detect or iddentify the objects , should have a alert and security feature .
