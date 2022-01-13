@@ -9,7 +9,7 @@
 |5|   |dropping in the container with the help of arm|
 
 
-## morphological chart
+## Morphological chart
 |SI.NO|Subfunctions|mean 1|mean 2|mean 3|mean 4|
 |-----|------------|------|------|-----|-------|
 |1|LED|RGB|SMD|COB|
@@ -19,3 +19,5 @@
 |5|GRIPPING TOOL|MULTI-FINGERED |PNEUMATIC|HYDRAULIC|ELECTRIC|
 |6|SENSOR|PROXIMITY|INFRARED|PHOTODETECTOR|PHOTOELECTRIC|
 |7|TRANSPORTATION|ALL TERRAIN WHEELS|TRACK SYSTEM||SERVO MOTOR TROLLEY|
+
+## Function tree
