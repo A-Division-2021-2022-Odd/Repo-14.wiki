@@ -19,4 +19,10 @@
 |13|Do you want security alert feature ?|yes|function|
 |14|Do you prefer any shape or design of the machine?|no|objective|
 
+## identifying clients objective
+|table 2 object identified|
+|-------------------------|
+
+|sl no.|Objectives|
+|1.|
 
