@@ -42,3 +42,17 @@
 | | |PORTABILITY|
 | | |USE OF STANDARD PART|
 | | |COST|
+ 
+# 4.4 FUNCTIONAL CLUSTURING
+
+
+
+
+
+
+# 4.5 SUBSYSTEM LIST
+|SL.NO|SUBSYSTEM|
+|-----|--------|
+|1|
+|2|
+|3|
