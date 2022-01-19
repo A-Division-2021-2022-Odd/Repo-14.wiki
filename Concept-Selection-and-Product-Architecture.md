@@ -6,3 +6,5 @@
 |3|Size|7|
 |4|User friendly|8|
 |5|Safety|9|
+ 
+# 4.2 Pugh Chart
