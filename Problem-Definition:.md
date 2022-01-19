@@ -79,7 +79,7 @@
 |Safety|9|
 |Ease of use|	8|
 |Portability	|6|
-|Use of standard parts|	 |
+|Use of standard parts|5	 |
 |Cost|	3|
 
 ### Write Pugh chart for the 4 alternative designs shown in figures
